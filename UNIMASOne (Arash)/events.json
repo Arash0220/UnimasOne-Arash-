@@ -1,0 +1,20 @@
+[
+    {
+        "title": "AI and Technology Talk",
+        "category": "Academic",
+        "date": "10 December 2026",
+        "description": "Explore artificial intelligence and emerging technology."
+    },
+    {
+        "title": "Campus Community Day",
+        "category": "Social",
+        "date": "12 December 2026",
+        "description": "Meet fellow students and join campus activities."
+    },
+    {
+        "title": "Interfaculty Sports Day",
+        "category": "Sports",
+        "date": "15 December 2026",
+        "description": "Enjoy friendly sports competitions with other faculties."
+    }
+]
